@@ -1,0 +1,8 @@
+/* algo simple para que no se vea tan perfecto */
+.hero{
+  background: #2c3e50;
+}
+.carrusel-img{
+  height: 620px;
+  object-fit: cover;
+}
